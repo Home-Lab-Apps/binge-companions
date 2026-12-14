@@ -602,7 +602,7 @@ jobs:
         # A step key, NOT a `with:` input: claude-code-action declares no timeout input, and a
         # composite action silently drops what it does not declare.
         timeout-minutes: ${{ inputs.agent_timeout_minutes }}
-        uses: anthropics/claude-code-action@12dd8d74c712f5f3669365b2369b558c495b1104 # v1.0.238
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           # Empty unless the runner has a cache: then the action installs nothing itself.
           path_to_claude_code_executable: ${{ steps.cc_cache.outputs.claude_path }}
