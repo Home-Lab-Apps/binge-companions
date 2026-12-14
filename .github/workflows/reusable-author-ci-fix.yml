@@ -1454,7 +1454,7 @@ jobs:
         if: >
           always() && job.status != 'success' && steps.pr.outputs.number != '' &&
           steps.guard.outputs.skip != 'true' && steps.log.outputs.skip != 'true'
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: agent-diagnostics-ci-fix-${{ steps.pr.outputs.number }}
           path: ${{ runner.temp }}/agent-diagnostics
@@ -2145,7 +2145,7 @@ jobs:
         if: >
           always() && job.status != 'success' &&
           steps.decide.outputs.branch != '' && steps.log.outputs.skip != 'true'
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: agent-diagnostics-ci-fix-default-${{ github.event.workflow_run.head_sha }}
           path: ${{ runner.temp }}/agent-diagnostics
