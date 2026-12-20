@@ -123,7 +123,7 @@ repository, [binge-seerr](https://github.com/Home-Lab-Apps/homelab-seerr).
 The build includes its shared Gradle gates from `build-logic/binge-ci-gates`, so a plain clone is enough:
 
 ```sh
-git clone https://github.com/ScottCooper92/binge-companions
+git clone https://github.com/Home-Lab-Apps/binge-companions
 ```
 
 Then run:

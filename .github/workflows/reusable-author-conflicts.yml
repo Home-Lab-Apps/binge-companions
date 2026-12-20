@@ -50,7 +50,7 @@ on:
         default: agent
       author_bot:
         type: string
-        default: binge-pr-author[bot]
+        default: home-lab-author[bot]
       author_bot_id:
         description: >
           The author app's bot user id, for the commit author address and for
@@ -65,7 +65,7 @@ on:
           pushes most likely to conflict an open PR is that bot, which checkHumanActor
           rejects by default.
         type: string
-        default: binge-pr-reviewer[bot]
+        default: home-lab-review[bot]
       suppression_files:
         description: >
           Newline-separated globs naming this repository's suppression lists: the baselines and

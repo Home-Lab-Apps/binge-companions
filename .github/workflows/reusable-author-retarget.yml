@@ -50,7 +50,7 @@ on:
         default: agent
       author_bot:
         type: string
-        default: binge-pr-author[bot]
+        default: home-lab-author[bot]
       author_bot_id:
         description: >
           The author app's bot user id, for the commit author address. Passed from the

@@ -41,12 +41,12 @@ jobs:
     # Skip coordinator status notes (first line `<!-- to-coordinator`): posted under the maintainer's account, they would start a run with nothing to answer.
     if: >
       !startsWith(github.event.comment.body, '<!-- to-coordinator') &&
-      github.event.sender.login != 'binge-pr-author[bot]' &&
+      github.event.sender.login != 'home-lab-author[bot]' &&
       (github.event_name != 'issue_comment' ||
        (github.event.issue.pull_request &&
-        github.event.sender.login != 'binge-pr-reviewer[bot]')) &&
+        github.event.sender.login != 'home-lab-review[bot]')) &&
       (github.event_name != 'pull_request_review' || github.event.review.state != 'approved') &&
-      (github.event.sender.login == 'binge-pr-reviewer[bot]' ||
+      (github.event.sender.login == 'home-lab-review[bot]' ||
        contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'),
                 github.event.review.author_association || github.event.comment.author_association)) &&
       (!github.event.pull_request || github.event.pull_request.head.repo.full_name == github.repository) &&

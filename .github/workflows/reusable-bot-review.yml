@@ -130,7 +130,7 @@ on:
           Admitted through claude-code-action's checkHumanActor, since a
           workflow_run inherits its actor from the CI run.
         type: string
-        default: binge-pr-author[bot]
+        default: home-lab-author[bot]
       max_rebuttals:
         description: >
           How many times the author bot's reply to a CHANGES_REQUESTED verdict re-opens the review
