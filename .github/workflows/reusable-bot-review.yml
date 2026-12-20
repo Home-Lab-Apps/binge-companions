@@ -1,4 +1,4 @@
-# Vendored from ScottCooper92/binge-ci at de44a7c780434385c40ecf599b7f3ebd10e7fb76 (v1.0.59). Frozen copy.
+# Vendored from Home-Lab-Apps/homelab-ci at de44a7c780434385c40ecf599b7f3ebd10e7fb76 (v1.0.59). Frozen copy.
 name: Bot review
 
 # Reviewer app: reviews a PR once CI is GREEN.

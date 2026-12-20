@@ -613,7 +613,7 @@ The host is a courier for a source and never a consumer of it. In order of how m
    would, keeps nothing past the sitting, and never renders a page. The no-web-view line is the
    decision the whole stance rests on; a web view is what an app cannot be un-removed for. The
    host's own player for a STREAM source was added on 2026-10-24, on the maintainer's decision
-   (ScottCooper92/Binge#3968): anything that opens in VLC today should play in Binge's own player,
+   (Home-Lab-Apps/Binge#3968): anything that opens in VLC today should play in Binge's own player,
    which already exists for LIBRARY and is held to these rules, with the hand-off kept beside it.
 2. **The host validates and drops; it never repairs.** The URL scheme is each contract's own rule:
    STREAM takes https only, and LIBRARY's `PLAYBACK_SOURCE` also takes http, but only when every

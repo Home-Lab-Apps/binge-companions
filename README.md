@@ -116,7 +116,7 @@ minify-check/  A probe app shrunk by R8; its test fails if a consumer keep rule 
 ```
 
 The conformance harness joins when it is built. The reference companion app lives in its own
-repository, [binge-seerr](https://github.com/ScottCooper92/binge-seerr).
+repository, [binge-seerr](https://github.com/Home-Lab-Apps/homelab-seerr).
 
 ## Building
 

@@ -13,7 +13,7 @@ the journey these stages add up to.
    cost after R8. ✅ (held — tracked privately)
 4. **Reference companion: Seerr Companion** — extract the in-tree Seerr integration from Binge into a
    real companion app. It serves REQUEST v1 with production traffic. ✅ at contract parity
-   ([binge-seerr](https://github.com/ScottCooper92/binge-seerr)); production traffic is what
+   ([binge-seerr](https://github.com/Home-Lab-Apps/homelab-seerr)); production traffic is what
    moves the contract out of draft.
 5. **SDK + conformance harness** — publish `binge-companion-sdk`: the binder server bootstrap,
    the `SecurityPolicy` wiring, and the handshake scaffold. Also publish a conformance suite.
@@ -23,7 +23,7 @@ the journey these stages add up to.
    is a hand-off; `PLAYBACK_SOURCE` is the one opt-in exception, for Binge's own player or an
    installed player the user chose. See `Architecture.md` > LIBRARY.
 7. **Jellyfin companion** — the first LIBRARY companion, serving `PLAYBACK_SOURCE` and
-   `PLAYBACK_PROGRESS` ([ephyra](https://github.com/ScottCooper92/ephyra)). Its own
+   `PLAYBACK_PROGRESS` ([ephyra](https://github.com/Home-Lab-Apps/ephyra)). Its own
    UI is sign-in and a console for the user's server, as binge-seerr's is for Seerr: approving Quick
    Connect codes, devices, and for an admin a dashboard, library scans, tasks, activity and users.
    Browsing and playing the library stay with Binge and Jellyfin's own apps.

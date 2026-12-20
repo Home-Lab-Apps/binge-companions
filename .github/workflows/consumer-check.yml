@@ -43,7 +43,7 @@ jobs:
   seerr:
     uses: ./.github/workflows/reusable-consumer-check.yml
     with:
-      consumer: ScottCooper92/binge-seerr
+      consumer: Home-Lab-Apps/homelab-seerr
       tasks: ':app:compileDebugKotlin :app:compileDebugUnitTestKotlin'
       private_consumer: true
     secrets:
