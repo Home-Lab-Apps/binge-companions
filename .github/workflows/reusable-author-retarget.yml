@@ -1,4 +1,4 @@
-# Vendored from ScottCooper92/binge-ci at de44a7c780434385c40ecf599b7f3ebd10e7fb76 (v1.0.59). Frozen copy.
+# Vendored from Home-Lab-Apps/homelab-ci at de44a7c780434385c40ecf599b7f3ebd10e7fb76 (v1.0.59). Frozen copy.
 name: Author - catch up a retargeted PR
 
 # Catches a stranded PR up to the default branch, and retargets one opened onto a
@@ -50,7 +50,7 @@ on:
         default: agent
       author_bot:
         type: string
-        default: binge-pr-author[bot]
+        default: home-lab-author[bot]
       author_bot_id:
         description: >
           The author app's bot user id, for the commit author address. Passed from the

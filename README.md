@@ -116,14 +116,14 @@ minify-check/  A probe app shrunk by R8; its test fails if a consumer keep rule 
 ```
 
 The conformance harness joins when it is built. The reference companion app lives in its own
-repository, [binge-seerr](https://github.com/ScottCooper92/binge-seerr).
+repository, [binge-seerr](https://github.com/Home-Lab-Apps/homelab-seerr).
 
 ## Building
 
 The build includes its shared Gradle gates from `build-logic/binge-ci-gates`, so a plain clone is enough:
 
 ```sh
-git clone https://github.com/ScottCooper92/binge-companions
+git clone https://github.com/Home-Lab-Apps/binge-companions
 ```
 
 Then run:
